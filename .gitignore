@@ -1,0 +1,18 @@
+# Секреты
+config.php
+.env
+
+# Логи и временные файлы
+log/
+pid/
+
+# Системные файлы macOS
+.DS_Store
+._.DS_Store
+.Spotlight-V100
+.Trashes
+
+# Файлы редакторов
+.vscode/
+.idea/
+*.sublime-*

@@ -1,0 +1,17 @@
+body {
+    font-size: 13px;
+}
+.btn {
+    font-size: 13px;
+}
+a, a:hover, a:visited, a:active {
+    text-decoration: none !important;
+}
+
+.sidebar-nav .nav-header {
+    padding: .30em .25em .30em 1em;
+}
+.form-control {
+    font-size: 13px;
+    color: #666;
+}
